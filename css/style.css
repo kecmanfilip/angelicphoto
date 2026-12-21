@@ -3809,4 +3809,6 @@ em {
 .firme-form__consent { display: flex; gap: .7rem; align-items: flex-start; line-height: 1.5; font-size: .95rem; }
 .firme-form__consent input { margin-top: .3rem; flex: none; }
 .firme-form__status { margin-top: 1rem; padding: 1rem 1.2rem; background: #faf8f5; border-left: 3px solid #b8860b; border-radius: 4px; }
-.firme-form input[type="file"] { padding: .7rem; }
+.firme-rules { grid-template-columns: 1fr 1fr; gap: 3rem; }
+@media (max-width: 768px) { .firme-rules { grid-template-columns: 1fr; } }
+.pricing-cards.pricing-cards--1 { grid-template-columns: minmax(0, 380px); justify-content: center; }

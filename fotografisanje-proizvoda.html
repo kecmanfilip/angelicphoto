@@ -970,7 +970,7 @@
                     <h2 class="section-header__heading" id="obrada-heading">Obrada Vaših slika u kataloške scene</h2>
                     <p class="section-header__desc">Već imate slike proizvoda na beloj pozadini? Pošaljite ih, a mi ih postavljamo u kataloške scene. Jedna probna slika je besplatna.</p>
                 </div>
-                <div class="pricing-cards">
+                <div class="pricing-cards pricing-cards--1">
                     <div class="pricing-card pricing-card--featured">
                         <div class="pricing-card__badge">Za web shopove</div>
                         <div class="pricing-card__header">
@@ -1022,9 +1022,9 @@
                 <div class="section-header">
                     <span class="section-header__label">✦ Upit</span>
                     <h2 class="section-header__heading" id="pr-form-heading">Pošaljite upit i slike</h2>
-                    <p class="section-header__desc">Priložite slike proizvoda na beloj pozadini i opišite scenu koju želite.</p>
+                    <p class="section-header__desc">Pošaljite link do slika proizvoda na beloj pozadini i opišite scenu koju želite.</p>
                 </div>
-                <form id="pr-form" class="contact-form firme-form" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" data-sent-url="fotografisanje-proizvoda.html">
+                <form id="pr-form" class="contact-form firme-form" action="https://api.web3forms.com/submit" method="POST" data-sent-url="fotografisanje-proizvoda.html">
                     <input type="hidden" name="access_key" value="07ca6d57-3ea8-4311-9c43-f44bf85587d5">
                     <input type="hidden" name="subject" value="Upit: obrada fotografija proizvoda">
                     <input type="hidden" name="from_name" value="Angelic Photo Website">
@@ -1074,14 +1074,14 @@
                         <textarea id="pr-message" name="message" class="contact-form__input contact-form__textarea" rows="4" placeholder="Rok isporuke, posebne želje, sve što želite da znam unapred"></textarea>
                     </div>
                     <div class="contact-form__group">
-                        <label for="pr-files" class="contact-form__label">Slike <small>(opciono, do 20 fajlova)</small></label>
-                        <input type="file" id="pr-files" name="attachment" class="contact-form__input" accept="image/jpeg,image/png,image/webp" multiple data-max-files="20" data-max-mb="10">
-                        <small class="firme-form__note" data-files-note>Prihvatamo JPG, PNG i WebP, do 10 MB po slici. Ako slanje ne uspe ili imate mnogo slika, pošaljite ih preko WhatsApp-a (+381 66 670 2000) ili linka za preuzimanje.</small>
+                        <label for="pr-link" class="contact-form__label">Link do slika <small>(opciono)</small></label>
+                        <input type="url" id="pr-link" name="link_do_slika" class="contact-form__input" placeholder="https://we.tl/... ili Google Drive link">
+                        <small class="firme-form__note">Nalepite link za preuzimanje (WeTransfer ili Google Drive) ili nam slike pošaljite preko <a href="https://wa.me/381666702000" rel="noopener" target="_blank">WhatsApp-a (+381 66 670 2000)</a>.</small>
                     </div>
                     <div class="contact-form__group">
                         <label class="firme-form__consent">
                             <input type="checkbox" name="saglasnost" value="da" required>
-                            <span>Potvrđujem da imam pravo da koristim priložene slike i saglasan/saglasna sam da se koriste isključivo za obradu moje narudžbine, u skladu sa <a href="/privacy-policy.html">politikom privatnosti</a>. <span aria-hidden="true">*</span></span>
+                            <span>Potvrđujem da imam pravo da koristim poslate slike i saglasan/saglasna sam da se koriste isključivo za obradu moje narudžbine, u skladu sa <a href="/privacy-policy.html">politikom privatnosti</a>. <span aria-hidden="true">*</span></span>
                         </label>
                     </div>
                     <button type="submit" class="btn btn--primary btn--lg contact-form__submit">Pošaljite upit</button>
