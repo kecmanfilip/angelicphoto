@@ -3802,3 +3802,11 @@ em {
     .print-highlight { padding: var(--space-lg); }
     .print-highlight__price { font-size: var(--fs-2xl); }
 }
+
+/* ===== Formulari za firme (nekretnine, obrada proizvoda) ===== */
+.firme-form { max-width: 760px; margin: 0 auto; }
+.firme-form__note { display: block; margin-top: .4rem; color: #5a5a5a; line-height: 1.5; }
+.firme-form__consent { display: flex; gap: .7rem; align-items: flex-start; line-height: 1.5; font-size: .95rem; }
+.firme-form__consent input { margin-top: .3rem; flex: none; }
+.firme-form__status { margin-top: 1rem; padding: 1rem 1.2rem; background: #faf8f5; border-left: 3px solid #b8860b; border-radius: 4px; }
+.firme-form input[type="file"] { padding: .7rem; }
