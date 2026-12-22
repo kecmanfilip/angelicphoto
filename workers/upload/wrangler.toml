@@ -2,8 +2,8 @@
 # Objavljivanje (jednom, sa nalogom vlasnika), iz ovog foldera:
 #   npx wrangler r2 bucket create angelicphoto-slike
 #   npx wrangler r2 bucket lifecycle add angelicphoto-slike brisanje-30-dana --expire-days 30
-#   npx wrangler kv namespace create RATE          (upišite dobijeni id dole)
-#   npx wrangler deploy                            (upišite dobijenu adresu + /upload u js/firme-form.js)
+#   npx wrangler kv namespace create RATE          (id je upisan dole)
+#   npx wrangler deploy                            (adresa je upisana u js/firme-form.js)
 name = "angelicphoto-upload"
 main = "index.js"
 compatibility_date = "2026-10-01"
@@ -17,4 +17,4 @@ bucket_name = "angelicphoto-slike"
 
 [[kv_namespaces]]
 binding = "RATE"
-id = "UPISITE_ID"
+id = "4e08b75f587341c7b1d31ee6dd6595b6"

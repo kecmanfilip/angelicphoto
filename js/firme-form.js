@@ -3,8 +3,8 @@
    ka slikama zatim ide preko Web3Forms na email. */
 (function () {
   'use strict';
-  // Upisati adresu posle objavljivanja Worker-a, npr. https://angelicphoto-upload.NALOG.workers.dev/upload
-  var UPLOAD_URL = '';
+  // Adresa prijema slika (workers/upload). Ako se isprazni, formular nudi link ili WhatsApp.
+  var UPLOAD_URL = 'https://angelicphoto-upload.kecman-filip.workers.dev/upload';
   var forms = document.querySelectorAll('.firme-form');
   if (!forms.length) return;
 
