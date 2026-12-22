@@ -83,7 +83,7 @@
         "itemListElement": [
             {
                 "@type": "Offer",
-                "name": "Paket A: obrada Vaših slika, tlocrt i tekst oglasa",
+                "name": "Paket A: obrada vaših slika, tlocrt i tekst oglasa",
                 "price": "30",
                 "priceCurrency": "EUR",
                 "description": "Cena po oglasu, do 15 slika"
@@ -116,7 +116,7 @@
             "name": "Koliko košta obrada slika za oglas?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Paket A, obrada Vaših slika uz tlocrt i tekst oglasa, košta 30€ po oglasu, do 15 slika. Paket B, fotografisanje na adresi, košta 90€ po nekretnini."
+                "text": "Paket A, obrada vaših slika uz tlocrt i tekst oglasa, košta 30€ po oglasu, do 15 slika. Paket B, fotografisanje na adresi, košta 90€ po nekretnini."
             }
         },
         {
@@ -132,7 +132,7 @@
             "name": "Da li uklanjate ili skrivate vlagu, pukotine i oštećenja?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, jer to štiti i Vas i kupca."
+                "text": "Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, jer to štiti i vas i kupca."
             }
         },
         {
@@ -148,7 +148,7 @@
             "name": "Da li koristite virtuelni nameštaj?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Samo na Vaš izričit zahtev, i uvek uz jasnu oznaku na slici da je nameštaj virtuelan. Takve slike nikad ne predstavljamo kao stvarno stanje."
+                "text": "Samo na vaš izričit zahtev, i uvek uz jasnu oznaku na slici da je nameštaj virtuelan. Takve slike nikad ne predstavljamo kao stvarno stanje."
             }
         },
         {
@@ -156,7 +156,7 @@
             "name": "Kako nastaje tlocrt?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tlocrt se crta prema merama koje Vi dostavite. U Paketu A ne merimo prostor, pa je tačnost mera na Vama. U Paketu B mere se mogu uzeti na licu mesta, po dogovoru."
+                "text": "Tlocrt se crta prema merama koje vi dostavite. U Paketu A ne merimo prostor, pa je tačnost mera na vama. U Paketu B mere se mogu uzeti na licu mesta, po dogovoru."
             }
         },
         {
@@ -277,13 +277,13 @@
     <main>
 
         <section class="svc-hero" aria-labelledby="svc-hero-heading">
-            <div class="svc-hero__grid" style="grid-template-columns:1fr; min-height:auto; padding-block:clamp(3rem,6vw,5rem);">
-                <div class="svc-hero__text" style="max-width:820px; margin-inline:auto;">
+            <div class="svc-hero__grid">
+                <div class="svc-hero__text">
                     <nav class="svc-hero__breadcrumb" aria-label="Breadcrumb">
                         <a href="/">Početna</a><span class="sep">/</span><a href="/biznis-portreti.html">Biznis fotografisanje</a><span class="sep">/</span><span class="current">Fotografije za nekretnine</span>
                     </nav>
                     <h1 class="svc-hero__title" id="svc-hero-heading">Fotografije za nekretnine koje <span class="accent">govore istinu</span>, a lepo izgledaju.</h1>
-                    <p class="svc-hero__lede">Za agencije i vlasnike u Pančevu i Beogradu. Sređujemo Vaše slike, crtamo tlocrt prema Vašim merama i pišemo tekst oglasa, ili dolazimo i fotografišemo mi.</p>
+                    <p class="svc-hero__lede">Za agencije i vlasnike u Pančevu i Beogradu. Obrađujemo vaše slike, crtamo tlocrt prema vašim merama i pišemo tekst oglasa, ili dolazimo i fotografišemo mi.</p>
                     <div class="svc-hero__actions">
                         <a href="#upit" class="svc-hero__btn svc-hero__btn--primary">Pošaljite upit <span class="arrow">→</span></a>
                         <a href="#paketi" class="svc-hero__btn svc-hero__btn--ghost">Pogledajte pakete</a>
@@ -294,6 +294,10 @@
                         <li class="svc-hero__chip svc-hero__chip--location"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 13V6l6-3 6 3v7M6 13V9h4v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Pančevo i Beograd</b><a href="#paketi" class="svc-hero__price-btn">Cenovnik</a></li>
                     </ul>
                 </div>
+                <figure class="svc-hero__cover">
+                    <img src="images/nekretnine-tlocrt.svg" alt="Primer tlocrta stana koji crtamo uz oglas za nekretninu" class="svc-hero__cover-img" width="1200" height="1500" loading="eager" fetchpriority="high" decoding="async">
+                    <div class="svc-hero__cover-accent" aria-hidden="true"></div>
+                </figure>
             </div>
         </section>
 
@@ -306,10 +310,10 @@
                 </div>
                 <div class="pricing-cards">
                     <div class="pricing-card pricing-card--featured">
-                        <div class="pricing-card__badge">Najčešći izbor</div>
+                        <div class="pricing-card__badge">Preporučujemo</div>
                         <div class="pricing-card__header">
                             <h3 class="pricing-card__title">Paket A</h3>
-                            <p class="pricing-card__subtitle">Vi šaljete slike, mi ih sređujemo</p>
+                            <p class="pricing-card__subtitle">Vi šaljete slike, mi ih obradimo</p>
                         </div>
                         <div class="pricing-card__price">
                             <span class="pricing-card__amount">30€</span>
@@ -339,7 +343,7 @@
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Fotografisanje na adresi u Pančevu i Beogradu</li>
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Obrada svih slika</li>
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Tlocrt i tekst oglasa po dogovoru</li>
-                            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Termin prema Vašem rasporedu</li>
+                            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Termin prema vašem rasporedu</li>
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Dolazak uključen</li>
                         </ul>
                         <a href="#upit" class="btn btn--outline-dark btn--full">Pošaljite upit</a>
@@ -357,7 +361,7 @@
                         <ul class="pricing-card__features">
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Do 10 oglasa po Paketu A</li>
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Prioritet u rokovima</li>
-                            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ujednačen izgled svih Vaših oglasa</li>
+                            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ujednačen izgled svih vaših oglasa</li>
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Jedna kontakt osoba</li>
                             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 8l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ušteda od 50€ na 10 oglasa</li>
                         </ul>
@@ -371,7 +375,7 @@
             <div class="container service-intro__inner firme-rules">
                 <div class="service-intro__text">
                     <span class="service-intro__label">✦ Radimo</span>
-                    <h2 class="service-intro__heading" id="rules-heading">Šta radimo na <em>Vašim slikama</em></h2>
+                    <h2 class="service-intro__heading" id="rules-heading">Šta radimo na <em>vašim slikama</em></h2>
                     <p>Popravljamo fotografiju, a stvarno stanje nekretnine ostaje vidljivo.</p>
                     <ul class="service-intro__features">
                         <li>
@@ -388,14 +392,14 @@
                         </li>
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#b8860b" opacity="0.12"/><path d="M6 10l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                            Virtuelni nameštaj, samo na Vaš zahtev i uvek jasno označen na slici
+                            Virtuelni nameštaj, samo na vaš zahtev i uvek jasno označen na slici
                         </li>
                     </ul>
                 </div>
                 <div class="service-intro__text">
                     <span class="service-intro__label">✦ Ne radimo</span>
                     <h2 class="service-intro__heading">Šta <em>nikad ne radimo</em></h2>
-                    <p>Slika mora da odgovara onome što kupac zatiče na licu mesta. Tako oglas ostaje pošten, a Vi izbegavate nepotrebne sporove.</p>
+                    <p>Slika mora da odgovara onome što kupac zatiče na licu mesta. Tako oglas ostaje pošten, a vi izbegavate nepotrebne sporove.</p>
                     <ul class="service-intro__features">
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#b8860b" opacity="0.12"/><path d="M6 10l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -429,7 +433,7 @@
                     <div class="process-step">
                         <div class="process-step__number">01</div>
                         <h3 class="process-step__title">Upit</h3>
-                        <p class="process-step__text">Popunite formular i priložite slike. Kratko opišite šta Vam treba i do kada. Odgovor dobijate u roku od jednog radnog dana.</p>
+                        <p class="process-step__text">Popunite formular i priložite slike. Kratko opišite šta vam treba i do kada. Odgovor dobijate u roku od jednog radnog dana.</p>
                     </div>
                     <div class="process-step">
                         <div class="process-step__number">02</div>
@@ -439,12 +443,12 @@
                     <div class="process-step">
                         <div class="process-step__number">03</div>
                         <h3 class="process-step__title">Pregled</h3>
-                        <p class="process-step__text">Šaljemo Vam pregled u nižoj rezoluciji, sa vodenim žigom. Možete tražiti ispravke u dogovorenom broju krugova.</p>
+                        <p class="process-step__text">Šaljemo vam pregled u nižoj rezoluciji, sa vodenim žigom. Možete tražiti ispravke u dogovorenom broju krugova.</p>
                     </div>
                     <div class="process-step">
                         <div class="process-step__number">04</div>
                         <h3 class="process-step__title">Uplata i isporuka</h3>
-                        <p class="process-step__text">Kad ste zadovoljni, dogovaramo uplatu i podatke Vam šaljemo porukom. Po uplati dobijate slike u punoj rezoluciji, u formatima za web i štampu, preko linka za preuzimanje.</p>
+                        <p class="process-step__text">Kad ste zadovoljni, dogovaramo uplatu i podatke vam šaljemo porukom. Po uplati dobijate slike u punoj rezoluciji, u formatima za web i štampu, preko linka za preuzimanje.</p>
                     </div>
                 </div>
             </div>
@@ -492,7 +496,7 @@
                             <label for="nk-paket" class="contact-form__label">Paket <span aria-hidden="true">*</span></label>
                             <select id="nk-paket" name="paket" class="contact-form__input contact-form__select" required>
                                 <option value="" disabled selected>Izaberite paket</option>
-                                <option value="Paket A: obrada mojih slika">Paket A: obrada Vaših slika</option>
+                                <option value="Paket A: obrada mojih slika">Paket A: obrada vaših slika</option>
                                 <option value="Paket B: fotografisanje na adresi">Paket B: dolazimo i fotografišemo</option>
                                 <option value="Mesečni paket za agencije">Mesečni paket za agencije</option>
                                 <option value="Nisam siguran/sigurna">Nisam siguran/sigurna</option>
@@ -543,7 +547,7 @@
                     </div>
                     <p class="firme-form__error" role="alert" hidden></p>
                     <button type="submit" class="btn btn--primary btn--lg contact-form__submit">Pošaljite upit</button>
-                    <p class="firme-form__status" role="status" aria-live="polite" hidden>Hvala Vam. Upit je primljen, javljamo se u roku od jednog radnog dana.</p>
+                    <p class="firme-form__status" role="status" aria-live="polite" hidden>Hvala vam. Upit je primljen, javljamo se u roku od jednog radnog dana.</p>
                 </form>
             </div>
         </section>
@@ -561,7 +565,7 @@
                             <span>Koliko košta obrada slika za oglas?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Paket A, obrada Vaših slika uz tlocrt i tekst oglasa, košta 30€ po oglasu, do 15 slika. Paket B, fotografisanje na adresi, košta 90€ po nekretnini.</p></div>
+                        <div class="faq-item__answer"><p>Paket A, obrada vaših slika uz tlocrt i tekst oglasa, košta 30€ po oglasu, do 15 slika. Paket B, fotografisanje na adresi, košta 90€ po nekretnini.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
@@ -575,7 +579,7 @@
                             <span>Da li uklanjate ili skrivate vlagu, pukotine i oštećenja?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, jer to štiti i Vas i kupca.</p></div>
+                        <div class="faq-item__answer"><p>Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, jer to štiti i vas i kupca.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
@@ -589,14 +593,14 @@
                             <span>Da li koristite virtuelni nameštaj?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Samo na Vaš izričit zahtev, i uvek uz jasnu oznaku na slici da je nameštaj virtuelan. Takve slike nikad ne predstavljamo kao stvarno stanje.</p></div>
+                        <div class="faq-item__answer"><p>Samo na vaš izričit zahtev, i uvek uz jasnu oznaku na slici da je nameštaj virtuelan. Takve slike nikad ne predstavljamo kao stvarno stanje.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
                             <span>Kako nastaje tlocrt?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Tlocrt se crta prema merama koje Vi dostavite. U Paketu A ne merimo prostor, pa je tačnost mera na Vama. U Paketu B mere se mogu uzeti na licu mesta, po dogovoru.</p></div>
+                        <div class="faq-item__answer"><p>Tlocrt se crta prema merama koje vi dostavite. U Paketu A ne merimo prostor, pa je tačnost mera na vama. U Paketu B mere se mogu uzeti na licu mesta, po dogovoru.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
