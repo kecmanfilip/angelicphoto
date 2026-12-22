@@ -3813,3 +3813,6 @@ em {
 @media (max-width: 768px) { .firme-rules { grid-template-columns: 1fr; } }
 .pricing-cards.pricing-cards--1 { grid-template-columns: minmax(0, 380px); justify-content: center; }
 .firme-form__error { margin-bottom: 1rem; color: #a12622; line-height: 1.5; }
+.pricing-cards.pricing-cards--2 { grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; }
+@media (max-width: 768px) { .pricing-cards.pricing-cards--2 { grid-template-columns: minmax(0, 380px); } }
+@media (min-width: 1025px) { .service-process__steps.firme-steps { grid-template-columns: repeat(5, 1fr); } }

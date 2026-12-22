@@ -151,13 +151,7 @@
         <priority>0.6</priority>
     </url>
 
-    <!-- Za firme -->
-    <url>
-        <loc>https://angelicphoto.rs/za-firme.html</loc>
-        <lastmod>2026-12-21</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
+    <!-- Nekretnine -->
     <url>
         <loc>https://angelicphoto.rs/fotografije-za-nekretnine.html</loc>
         <lastmod>2026-12-21</lastmod>

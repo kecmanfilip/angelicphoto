@@ -50,7 +50,7 @@
       return;
     }
 
-    // Paket B i mesečni paket ne traže slike unapred (Anđela ih snima).
+    // Paket B i mesečni paket ne traže slike unapred (mi ih snimamo).
     if (paket) {
       var sync = function () { input.required = paket.value === '' || paket.value.indexOf('Paket A') === 0; };
       paket.addEventListener('change', sync);
