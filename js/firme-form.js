@@ -50,9 +50,9 @@
       return;
     }
 
-    // Paket B i mesečni paket ne traže slike unapred (mi ih snimamo).
+    // Slike su obavezne samo za obradu oglasa; kod ostalih paketa stižu kasnije ili ih mi snimamo.
     if (paket) {
-      var sync = function () { input.required = paket.value === '' || paket.value.indexOf('Paket A') === 0; };
+      var sync = function () { input.required = paket.value === '' || paket.value.indexOf('Obrada oglasa') === 0; };
       paket.addEventListener('change', sync);
       sync();
     }
