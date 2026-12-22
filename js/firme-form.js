@@ -36,6 +36,20 @@
       button.textContent = label;
     }
 
+    // Rezerva dok prijem slika nije objavljen (UPLOAD_URL prazan): link ili WhatsApp.
+    // Čim se upiše adresa, ovo se preskače i slike idu kroz formular.
+    if (!UPLOAD_URL) {
+      var group = input.closest('.contact-form__group');
+      group.innerHTML = '<label class="contact-form__label">Link do slika <small>(opciono)</small>' +
+        '<input type="url" name="link_do_slika" class="contact-form__input" placeholder="https://we.tl/... ili Google Drive link"></label>' +
+        '<small class="firme-form__note">Nalepite link za preuzimanje ili nam slike pošaljite preko ' +
+        '<a href="https://wa.me/381666702000" rel="noopener" target="_blank">WhatsApp-a (+381 66 670 2000)</a>.</small>';
+      form.addEventListener('submit', function () {
+        if (typeof gtag === 'function') gtag('event', 'form_submit', { form_id: form.id });
+      });
+      return;
+    }
+
     // Paket B i mesečni paket ne traže slike unapred (Anđela ih snima).
     if (paket) {
       var sync = function () { input.required = paket.value === '' || paket.value.indexOf('Paket A') === 0; };
@@ -56,7 +70,6 @@
       event.preventDefault();
       error.hidden = true;
       var files = Array.from(input.files);
-      if (files.length && !UPLOAD_URL) return fail('Slanje slika još nije uključeno.');
       button.disabled = true;
       try {
         var urls = [];
