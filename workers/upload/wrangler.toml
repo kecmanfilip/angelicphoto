@@ -1,0 +1,20 @@
+# Prijem slika sa formulara "Za firme". Besplatni Workers plan, privatni R2 bucket.
+# Objavljivanje (jednom, sa nalogom vlasnika), iz ovog foldera:
+#   npx wrangler r2 bucket create angelicphoto-slike
+#   npx wrangler r2 bucket lifecycle add angelicphoto-slike brisanje-30-dana --expire-days 30
+#   npx wrangler kv namespace create RATE          (upišite dobijeni id dole)
+#   npx wrangler deploy                            (upišite dobijenu adresu + /upload u js/firme-form.js)
+name = "angelicphoto-upload"
+main = "index.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://angelicphoto.rs,https://www.angelicphoto.rs"
+
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "angelicphoto-slike"
+
+[[kv_namespaces]]
+binding = "RATE"
+id = "UPISITE_ID"
