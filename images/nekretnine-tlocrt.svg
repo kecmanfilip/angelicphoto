@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500">
+<rect width="1200" height="1500" fill="#faf8f5"/>
+<rect x="205" y="280" width="110" height="330" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="400" y="370" width="150" height="130" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="720" y="220" width="280" height="65" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="935" y="285" width="65" height="200" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="200" y="890" width="270" height="220" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="215" y="905" width="70" height="85" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="215" y="1010" width="70" height="85" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="850" y="765" width="150" height="60" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<rect x="585" y="1120" width="110" height="160" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="45"/>
+<rect x="920" y="1200" width="80" height="80" fill="#efe6d2" stroke="#c9b27a" stroke-width="4" rx="10"/>
+<path d="M180 200 L1020 200 L1020 1300 L180 1300 L180 200" fill="none" stroke="#1a1a2e" stroke-width="18" stroke-linejoin="miter" stroke-linecap="square"/>
+<path d="M700 200 L700 540" fill="none" stroke="#1a1a2e" stroke-width="12" stroke-linejoin="miter" stroke-linecap="square"/>
+<path d="M180 740 L1020 740" fill="none" stroke="#1a1a2e" stroke-width="12" stroke-linejoin="miter" stroke-linecap="square"/>
+<path d="M560 740 L560 1300" fill="none" stroke="#1a1a2e" stroke-width="12" stroke-linejoin="miter" stroke-linecap="square"/>
+<path d="M560 1060 L1020 1060" fill="none" stroke="#1a1a2e" stroke-width="12" stroke-linejoin="miter" stroke-linecap="square"/>
+<path d="M290 200 L580 200" stroke="#faf8f5" stroke-width="24"/><path d="M290 200 L580 200" stroke="#b8860b" stroke-width="7"/>
+<path d="M780 200 L930 200" stroke="#faf8f5" stroke-width="24"/><path d="M780 200 L930 200" stroke="#b8860b" stroke-width="7"/>
+<path d="M1020 530 L1020 680" stroke="#faf8f5" stroke-width="24"/><path d="M1020 530 L1020 680" stroke="#b8860b" stroke-width="7"/>
+<path d="M180 920 L180 1080" stroke="#faf8f5" stroke-width="24"/><path d="M180 920 L180 1080" stroke="#b8860b" stroke-width="7"/>
+<path d="M420 740 L530 740" stroke="#faf8f5" stroke-width="24"/><path d="M420 740 L420 850" stroke="#b8860b" stroke-width="5"/><path d="M420 850 A110 110 0 0 0 530 740" fill="none" stroke="#b8860b" stroke-width="3" stroke-dasharray="9 8"/>
+<path d="M590 740 L700 740" stroke="#faf8f5" stroke-width="24"/><path d="M590 740 L590 850" stroke="#b8860b" stroke-width="5"/><path d="M590 850 A110 110 0 0 0 700 740" fill="none" stroke="#b8860b" stroke-width="3" stroke-dasharray="9 8"/>
+<path d="M1020 870 L1020 980" stroke="#faf8f5" stroke-width="24"/><path d="M1020 870 L910 870" stroke="#b8860b" stroke-width="5"/><path d="M910 870 A110 110 0 0 0 1020 980" fill="none" stroke="#b8860b" stroke-width="3" stroke-dasharray="9 8"/>
+<path d="M720 1060 L820 1060" stroke="#faf8f5" stroke-width="24"/><path d="M720 1060 L720 1160" stroke="#b8860b" stroke-width="5"/><path d="M720 1160 A100 100 0 0 0 820 1060" fill="none" stroke="#b8860b" stroke-width="3" stroke-dasharray="9 8"/>
+<text x="500" y="620" font-family="Georgia,serif" font-size="38" fill="#1a1a2e" text-anchor="middle">Dnevna soba</text><text x="500" y="662" font-family="Arial,sans-serif" font-size="27" fill="#8a6508" text-anchor="middle">28,1 m²</text>
+<text x="820" y="410" font-family="Georgia,serif" font-size="38" fill="#1a1a2e" text-anchor="middle">Kuhinja</text><text x="820" y="452" font-family="Arial,sans-serif" font-size="27" fill="#8a6508" text-anchor="middle">17,3 m²</text>
+<text x="372" y="1190" font-family="Georgia,serif" font-size="38" fill="#1a1a2e" text-anchor="middle">Spavaća soba</text><text x="372" y="1232" font-family="Arial,sans-serif" font-size="27" fill="#8a6508" text-anchor="middle">21,3 m²</text>
+<text x="770" y="940" font-family="Georgia,serif" font-size="38" fill="#1a1a2e" text-anchor="middle">Predsoblje</text><text x="770" y="982" font-family="Arial,sans-serif" font-size="27" fill="#8a6508" text-anchor="middle">14,7 m²</text>
+<text x="820" y="1215" font-family="Georgia,serif" font-size="38" fill="#1a1a2e" text-anchor="middle">Kupatilo</text><text x="820" y="1257" font-family="Arial,sans-serif" font-size="27" fill="#8a6508" text-anchor="middle">11,0 m²</text>
+<path d="M180 130H1020M180 115V145M1020 115V145" stroke="#b8860b" stroke-width="3"/><rect x="530" y="105" width="140" height="50" fill="#faf8f5"/><text x="600" y="141" font-family="Arial,sans-serif" font-size="30" fill="#8a6508" text-anchor="middle">8,4 m</text>
+<text x="600" y="1405" font-family="Georgia,serif" font-size="42" fill="#1a1a2e" text-anchor="middle">Primer tlocrta uz oglas</text></svg>
