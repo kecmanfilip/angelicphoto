@@ -116,7 +116,7 @@
             "name": "Koliko košta obrada slika za oglas?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Paket A, obrada Vaših slika uz tlocrt i tekst oglasa, košta 30 evra po oglasu, za do 15 slika. Paket B, fotografisanje na adresi, košta 90 evra po nekretnini."
+                "text": "Paket A, obrada Vaših slika uz tlocrt i tekst oglasa, košta 30€ po oglasu, do 15 slika. Paket B, fotografisanje na adresi, košta 90€ po nekretnini."
             }
         },
         {
@@ -124,7 +124,7 @@
             "name": "Šta ako nemam kvalitetne slike?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tada je Paket B bolji izbor. Dolazimo na adresu u Pančevu ili Beogradu i fotografišemo nekretninu. Cena je 90 evra, za do 20 slika."
+                "text": "Tada je Paket B bolji izbor. Dolazimo na adresu u Pančevu ili Beogradu i fotografišemo nekretninu. Cena je 90€, do 20 slika."
             }
         },
         {
@@ -132,7 +132,7 @@
             "name": "Da li uklanjate ili skrivate vlagu, pukotine i oštećenja?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, to štiti i Vas i kupca."
+                "text": "Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, jer to štiti i Vas i kupca."
             }
         },
         {
@@ -164,7 +164,7 @@
             "name": "Imate li ponudu za agencije sa više oglasa?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Da. Mesečni paket košta 250 evra i obuhvata do 10 oglasa po Paketu A. Za veći broj oglasa pošaljite upit."
+                "text": "Da. Mesečni paket košta 250€ i obuhvata do 10 oglasa po Paketu A. Za veći broj oglasa pošaljite upit."
             }
         },
         {
@@ -172,7 +172,7 @@
             "name": "Kada dobijam slike i kako se plaća?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Pre uplate dobijate pregled slika sa oznakom. Kad ste zadovoljni, dogovaramo uplatu, a po uplati stižu slike u punoj rezoluciji."
+                "text": "Pre uplate dobijate pregled slika sa vodenim žigom. Kad ste zadovoljni, dogovaramo uplatu, a po uplati stižu slike u punoj rezoluciji."
             }
         }
     ]
@@ -288,6 +288,11 @@
                         <a href="#upit" class="svc-hero__btn svc-hero__btn--primary">Pošaljite upit <span class="arrow">→</span></a>
                         <a href="#paketi" class="svc-hero__btn svc-hero__btn--ghost">Pogledajte pakete</a>
                     </div>
+                    <ul class="svc-hero__meta">
+                        <li class="svc-hero__chip"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.5"/><path d="M8 4v4l2.5 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="label">Odgovor:</span> <b>1 radni dan</b></li>
+                        <li class="svc-hero__chip"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 4h10v8H3z" stroke="currentColor" stroke-width="1.5"/><path d="M3 7h10" stroke="currentColor" stroke-width="1.5"/></svg><span class="label">Od:</span> <b>30 €</b></li>
+                        <li class="svc-hero__chip svc-hero__chip--location"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 13V6l6-3 6 3v7M6 13V9h4v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Pančevo i Beograd</b><a href="#paketi" class="svc-hero__price-btn">Cenovnik</a></li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -362,11 +367,12 @@
             </div>
         </section>
 
-        <section class="service-intro" aria-labelledby="rules-heading" style="background: var(--clr-bg-warm);">
+        <section class="service-intro" aria-labelledby="rules-heading">
             <div class="container service-intro__inner firme-rules">
                 <div class="service-intro__text">
                     <span class="service-intro__label">✦ Radimo</span>
-                    <h2 class="service-intro__heading" id="rules-heading">Šta radimo na Vašim slikama</h2>
+                    <h2 class="service-intro__heading" id="rules-heading">Šta radimo na <em>Vašim slikama</em></h2>
+                    <p>Popravljamo fotografiju, a stvarno stanje nekretnine ostaje vidljivo.</p>
                     <ul class="service-intro__features">
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#b8860b" opacity="0.12"/><path d="M6 10l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -388,7 +394,8 @@
                 </div>
                 <div class="service-intro__text">
                     <span class="service-intro__label">✦ Ne radimo</span>
-                    <h2 class="service-intro__heading">Šta nikad ne radimo</h2>
+                    <h2 class="service-intro__heading">Šta <em>nikad ne radimo</em></h2>
+                    <p>Slika mora da odgovara onome što kupac zatiče na licu mesta. Tako oglas ostaje pošten, a Vi izbegavate nepotrebne sporove.</p>
                     <ul class="service-intro__features">
                         <li>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#b8860b" opacity="0.12"/><path d="M6 10l3 3 5-5" stroke="#b8860b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -407,7 +414,6 @@
                             Ne predstavljamo virtuelni nameštaj kao stvarno stanje
                         </li>
                     </ul>
-                    <p>Slika mora da odgovara onome što kupac zatiče na vratima. Tako oglas ostaje pošten, a Vaša agencija ili Vi kao vlasnik bez nepotrebnih sporova.</p>
                 </div>
             </div>
         </section>
@@ -417,9 +423,9 @@
                 <div class="section-header">
                     <span class="section-header__label">✦ Tok rada</span>
                     <h2 class="section-header__heading" id="flow-heading">Od upita do isporuke</h2>
-                    <p class="section-header__desc">Pet jasnih koraka, bez iznenađenja. Pre uplate uvek vidite rezultat.</p>
+                    <p class="section-header__desc">Četiri jasna koraka, bez iznenađenja. Pre uplate uvek vidite rezultat.</p>
                 </div>
-                <div class="service-process__steps firme-steps">
+                <div class="service-process__steps">
                     <div class="process-step">
                         <div class="process-step__number">01</div>
                         <h3 class="process-step__title">Upit</h3>
@@ -428,22 +434,17 @@
                     <div class="process-step">
                         <div class="process-step__number">02</div>
                         <h3 class="process-step__title">Obrada</h3>
-                        <p class="process-step__text">Mi obrađujemo slike prema dogovoru i svaku proveravamo pre slanja.</p>
+                        <p class="process-step__text">Obrađujemo slike prema dogovoru i svaku proveravamo pre slanja.</p>
                     </div>
                     <div class="process-step">
                         <div class="process-step__number">03</div>
                         <h3 class="process-step__title">Pregled</h3>
-                        <p class="process-step__text">Šaljemo Vam pregled sa oznakom (vodeni žig) i niže rezolucije. Možete tražiti ispravke u dogovorenom broju krugova.</p>
+                        <p class="process-step__text">Šaljemo Vam pregled u nižoj rezoluciji, sa vodenim žigom. Možete tražiti ispravke u dogovorenom broju krugova.</p>
                     </div>
                     <div class="process-step">
                         <div class="process-step__number">04</div>
-                        <h3 class="process-step__title">Uplata</h3>
-                        <p class="process-step__text">Kad ste zadovoljni, dogovaramo uplatu. Podatke za uplatu šaljemo Vam porukom.</p>
-                    </div>
-                    <div class="process-step">
-                        <div class="process-step__number">05</div>
-                        <h3 class="process-step__title">Isporuka</h3>
-                        <p class="process-step__text">Po uplati dobijate slike u punoj rezoluciji, u formatima za web i štampu, preko linka za preuzimanje.</p>
+                        <h3 class="process-step__title">Uplata i isporuka</h3>
+                        <p class="process-step__text">Kad ste zadovoljni, dogovaramo uplatu i podatke Vam šaljemo porukom. Po uplati dobijate slike u punoj rezoluciji, u formatima za web i štampu, preko linka za preuzimanje.</p>
                     </div>
                 </div>
             </div>
@@ -491,9 +492,9 @@
                             <label for="nk-paket" class="contact-form__label">Paket <span aria-hidden="true">*</span></label>
                             <select id="nk-paket" name="paket" class="contact-form__input contact-form__select" required>
                                 <option value="" disabled selected>Izaberite paket</option>
-                                <option value="Paket A: obrada mojih slika">Paket A: obrada Vaših slika (30€)</option>
-                                <option value="Paket B: fotografisanje na adresi">Paket B: dolazimo i fotografišemo (90€)</option>
-                                <option value="Mesečni paket za agencije">Mesečni paket za agencije (250€)</option>
+                                <option value="Paket A: obrada mojih slika">Paket A: obrada Vaših slika</option>
+                                <option value="Paket B: fotografisanje na adresi">Paket B: dolazimo i fotografišemo</option>
+                                <option value="Mesečni paket za agencije">Mesečni paket za agencije</option>
                                 <option value="Nisam siguran/sigurna">Nisam siguran/sigurna</option>
                             </select>
                         </div>
@@ -526,7 +527,7 @@
 
                     <div class="contact-form__group">
                         <label for="nk-message" class="contact-form__label">Napomena <small>(opciono)</small></label>
-                        <textarea id="nk-message" name="message" class="contact-form__input contact-form__textarea" rows="4" placeholder="Rok isporuke, posebne želje, sve što želite da znam unapred"></textarea>
+                        <textarea id="nk-message" name="message" class="contact-form__input contact-form__textarea" rows="4" placeholder="Rok isporuke, posebne želje, sve što želite da znamo unapred"></textarea>
                     </div>
                     <div class="contact-form__group">
                         <label for="nk-files" class="contact-form__label">Slike <small>(obavezno za Paket A)</small></label>
@@ -560,21 +561,21 @@
                             <span>Koliko košta obrada slika za oglas?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Paket A, obrada Vaših slika uz tlocrt i tekst oglasa, košta 30 evra po oglasu, za do 15 slika. Paket B, fotografisanje na adresi, košta 90 evra po nekretnini.</p></div>
+                        <div class="faq-item__answer"><p>Paket A, obrada Vaših slika uz tlocrt i tekst oglasa, košta 30€ po oglasu, do 15 slika. Paket B, fotografisanje na adresi, košta 90€ po nekretnini.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
                             <span>Šta ako nemam kvalitetne slike?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Tada je Paket B bolji izbor. Dolazimo na adresu u Pančevu ili Beogradu i fotografišemo nekretninu. Cena je 90 evra, za do 20 slika.</p></div>
+                        <div class="faq-item__answer"><p>Tada je Paket B bolji izbor. Dolazimo na adresu u Pančevu ili Beogradu i fotografišemo nekretninu. Cena je 90€, do 20 slika.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
                             <span>Da li uklanjate ili skrivate vlagu, pukotine i oštećenja?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, to štiti i Vas i kupca.</p></div>
+                        <div class="faq-item__answer"><p>Ne. Ne skrivamo vlagu, pukotine ni druga oštećenja, i ne menjamo pogled iz prozora niti veličinu i proporcije prostora. Slika mora da odgovara stvarnom stanju nekretnine, jer to štiti i Vas i kupca.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
@@ -602,14 +603,14 @@
                             <span>Imate li ponudu za agencije sa više oglasa?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Da. Mesečni paket košta 250 evra i obuhvata do 10 oglasa po Paketu A. Za veći broj oglasa pošaljite upit.</p></div>
+                        <div class="faq-item__answer"><p>Da. Mesečni paket košta 250€ i obuhvata do 10 oglasa po Paketu A. Za veći broj oglasa pošaljite upit.</p></div>
                     </details>
                     <details class="faq-item">
                         <summary class="faq-item__question">
                             <span>Kada dobijam slike i kako se plaća?</span>
                             <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         </summary>
-                        <div class="faq-item__answer"><p>Pre uplate dobijate pregled slika sa oznakom. Kad ste zadovoljni, dogovaramo uplatu, a po uplati stižu slike u punoj rezoluciji.</p></div>
+                        <div class="faq-item__answer"><p>Pre uplate dobijate pregled slika sa vodenim žigom. Kad ste zadovoljni, dogovaramo uplatu, a po uplati stižu slike u punoj rezoluciji.</p></div>
                     </details>
                 </div>
             </div>
